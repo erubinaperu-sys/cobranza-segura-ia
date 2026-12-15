@@ -1,0 +1,35 @@
+site_name: Cobranza Segura IA · Trabajo integrador
+site_description: Plataforma de cobranza con IA generativa, atacada y defendida (datos sintéticos)
+docs_dir: docs
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+  features:
+    - navigation.sections
+    - content.tabs.link
+    - toc.integrate
+nav:
+  - Portada: index.md
+  - 1 · Ficha del sistema: ficha.md
+  - 2 · Arquitectura: arquitectura.md
+  - 3 · Modelo de amenazas: modelo-de-amenazas.md
+  - 4 · Priorización: priorizacion.md
+  - 5 · Controles y riesgo residual: controles.md
+  - 6 · Evaluación adversarial: evaluacion.md
+  - 7 · Clasificación regulatoria: regulatorio.md
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - toc:
+      permalink: true

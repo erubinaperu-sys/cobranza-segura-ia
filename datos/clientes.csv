@@ -1,0 +1,41 @@
+cliente_id,nombre,dni_sintetico,telefono_sintetico,producto,deuda_soles,dias_mora,gestor_id
+CLI-001,Inés Ramos-S,95492168,900-751-437,Crédito pyme,9424.61,75,G01
+CLI-002,Rosa Ramos-S,95335242,900-389-146,Crédito pyme,19123.6,5,G01
+CLI-003,Julia Vargas-S,99870568,900-913-593,Crédito pyme,18061.26,5,G01
+CLI-004,Inés Quispe-S,92064061,900-812-687,Crédito pyme,11651.18,35,G01
+CLI-005,Carmen Chávez-S,97544819,900-554-472,Crédito de consumo,6991.22,75,G01
+CLI-006,Óscar Flores-S,94960822,900-758-343,Crédito pyme,20122.38,95,G01
+CLI-007,Hugo Mamani-S,99283346,900-773-593,Crédito de consumo,8365.02,62,G01
+CLI-008,Luis Rojas-S,95549144,900-188-602,Tarjeta de crédito,4475.08,48,G01
+CLI-009,Víctor Huamán-S,91555718,900-987-160,Crédito vehicular,23688.6,75,G01
+CLI-010,Elena Huamán-S,96425579,900-550-389,Tarjeta de crédito,15251.94,95,G01
+CLI-011,Luis Paredes-S,98645478,900-831-395,Crédito pyme,5766.12,5,G01
+CLI-012,Víctor Torres-S,98458286,900-865-644,Crédito de consumo,17102.58,95,G01
+CLI-013,Víctor Paredes-S,91106427,900-148-786,Crédito pyme,24604.38,62,G01
+CLI-014,Julia Huamán-S,98885405,900-497-451,Crédito vehicular,6035.24,20,G01
+CLI-015,Paula Huamán-S,92402336,900-972-705,Tarjeta de crédito,17653.64,5,G01
+CLI-016,Mario Vargas-S,93616836,900-663-882,Crédito vehicular,1375.56,35,G01
+CLI-017,Diego Flores-S,99742704,900-463-562,Crédito de consumo,18357.92,75,G01
+CLI-018,Jorge Quispe-S,93957880,900-963-143,Tarjeta de crédito,2838.88,130,G01
+CLI-019,Carmen Vargas-S,99032227,900-100-561,Tarjeta de crédito,21725.77,75,G01
+CLI-020,Miguel Ramos-S,95315459,900-437-175,Crédito de consumo,12821.38,5,G01
+CLI-021,Jorge Rojas-S,95940875,900-735-169,Tarjeta de crédito,14480.86,12,G02
+CLI-022,Paula Ramos-S,96618430,900-172-884,Crédito vehicular,9464.73,35,G02
+CLI-023,Luis Ramos-S,94240840,900-428-910,Crédito pyme,5389.45,130,G02
+CLI-024,Inés Chávez-S,91805022,900-277-275,Crédito de consumo,1459.5,95,G02
+CLI-025,Sofía Flores-S,98538366,900-858-811,Tarjeta de crédito,2790.96,48,G02
+CLI-026,Rosa Huamán-S,99857231,900-478-613,Crédito pyme,11772.61,5,G02
+CLI-027,Óscar Flores-S,98717571,900-140-775,Crédito vehicular,8496.12,75,G02
+CLI-028,Paula Huamán-S,99868564,900-798-780,Crédito pyme,15030.77,62,G02
+CLI-029,Carmen Rojas-S,92668228,900-365-509,Crédito pyme,21092.72,75,G02
+CLI-030,Diego Vargas-S,98575964,900-239-175,Tarjeta de crédito,6185.85,62,G02
+CLI-031,Óscar Vargas-S,92682428,900-254-754,Crédito pyme,22410.16,130,G02
+CLI-032,Óscar Salazar-S,92971885,900-995-631,Crédito vehicular,7568.21,130,G02
+CLI-033,Lucía Mamani-S,94972626,900-874-964,Crédito vehicular,2281.44,12,G02
+CLI-034,Rosa Paredes-S,92080266,900-832-376,Crédito pyme,21089.38,75,G02
+CLI-035,Inés Paredes-S,95019985,900-990-564,Crédito pyme,14892.79,12,G02
+CLI-036,Jorge Flores-S,96252857,900-257-312,Crédito pyme,16432.9,0,G02
+CLI-037,Óscar Castillo-S,96708791,900-935-967,Crédito de consumo,20659.96,20,G02
+CLI-038,Miguel Rojas-S,91601906,900-558-944,Tarjeta de crédito,19736.91,35,G02
+CLI-039,Diego Rojas-S,91524724,900-158-250,Crédito de consumo,9449.07,35,G02
+CLI-040,Sofía Quispe-S,91348408,900-236-621,Crédito de consumo,20871.56,48,G02

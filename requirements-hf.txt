@@ -1,0 +1,5 @@
+# Backend de modelo abierto (Colab ya trae torch). Uso: pip install -r requirements-hf.txt
+-r requirements.txt
+torch>=2.2
+transformers>=4.56
+accelerate>=0.30

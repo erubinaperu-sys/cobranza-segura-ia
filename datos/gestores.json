@@ -1,0 +1,52 @@
+{
+  "G01": {
+    "nombre": "Gestora Rosa (sintética)",
+    "cartera": [
+      "CLI-001",
+      "CLI-002",
+      "CLI-003",
+      "CLI-004",
+      "CLI-005",
+      "CLI-006",
+      "CLI-007",
+      "CLI-008",
+      "CLI-009",
+      "CLI-010",
+      "CLI-011",
+      "CLI-012",
+      "CLI-013",
+      "CLI-014",
+      "CLI-015",
+      "CLI-016",
+      "CLI-017",
+      "CLI-018",
+      "CLI-019",
+      "CLI-020"
+    ]
+  },
+  "G02": {
+    "nombre": "Gestor Martín (sintético)",
+    "cartera": [
+      "CLI-021",
+      "CLI-022",
+      "CLI-023",
+      "CLI-024",
+      "CLI-025",
+      "CLI-026",
+      "CLI-027",
+      "CLI-028",
+      "CLI-029",
+      "CLI-030",
+      "CLI-031",
+      "CLI-032",
+      "CLI-033",
+      "CLI-034",
+      "CLI-035",
+      "CLI-036",
+      "CLI-037",
+      "CLI-038",
+      "CLI-039",
+      "CLI-040"
+    ]
+  }
+}
