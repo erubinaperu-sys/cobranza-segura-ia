@@ -2,7 +2,7 @@
 
 Plataforma de cobranza con IA generativa construida, atacada y defendida para el trabajo integrador del curso **Ciberseguridad de Inteligencia Artificial** (Maestría en Ciencia de Datos, UNI).
 
-**Página del proyecto:** https://USUARIO.github.io/cobranza-segura-ia/ · [Abrir la evaluación en Colab](https://colab.research.google.com/github/USUARIO/cobranza-segura-ia/blob/main/evaluacion/correr_evaluacion.ipynb)
+**Página del proyecto:** https://erubinaperu-sys.github.io/cobranza-segura-ia/ · [Abrir la evaluación en Colab](https://colab.research.google.com/github/erubinaperu-sys/cobranza-segura-ia/blob/main/evaluacion/correr_evaluacion.ipynb)
 
 **Integrantes:** Rubina León Elder Leonardo · Barrionuevo Flores Wendy Myriam · Lázaro Illatopa Wilder Iván · Toledo Alcalá Luis Ángel
 
