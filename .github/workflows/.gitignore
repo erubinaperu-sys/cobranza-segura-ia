@@ -1,0 +1,13 @@
+.env
+*.env
+!.env.example
+memoria/*.json
+salidas/
+registros/eventos.jsonl
+src/artefactos/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+site/
